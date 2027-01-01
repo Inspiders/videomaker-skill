@@ -1,65 +1,73 @@
-# Videomaker Skill · 2027
+![Videomaker Skill · Adelino Manuel · Projeto 01 de 2027](Imagens/Capa.jpg)
 
-**O meu primeiro projeto de 2027, criado com o meu iPhone 16.**  
-Por Adelino Manuel
-
-Criei este guia para ajudar criadores de conteúdo a estudar luz, enquadramento e cor, tanto em Shorts como em vídeos longos. O Estúdio permite experimentar vários tratamentos na mesma imagem e guardar o resultado para a próxima edição.
-
-A proposta é estudar com a câmara na mão. Um LUT pode dar-te um ponto de partida. Para perceberes o que funciona, muda uma coisa de cada vez, compara os planos e volta a filmar.
-
-**[Ler o guia ilustrado de 20 páginas](Guias/Guia-iPhone-16.pdf)** · **[Descarregar o projeto completo](https://github.com/Inspiders/videomaker-skill/archive/refs/heads/main.zip)** · **[Explorar os LUTs](LUTs/2027)**
-
-![Estúdio de cor com a fotografia de teste, o histograma e as paletas de 2027](Imagens/Estudio.jpg)
-
-## Primeira experiência em cinco minutos
-
-1. Descarrega o ZIP, extrai a pasta e abre **Estudio.html** no Chrome ou Edge. A página funciona offline.
-2. Entra no **Estúdio** e abre uma captura de um vídeo teu em JPG, PNG ou WebP. As fotografias de demonstração são exemplos de terceiros.
-3. Escolhe **9:16** ou **16:9**. Usa **Ajustar** para ver a imagem inteira ou **Preencher** para recortar. Arrasta para reenquadrar.
-4. Em **Paletas 2027**, escolhe Shorts ou Longos e clica numa cor. Usa **Comparar** para ver o efeito sobre a mesma imagem.
-5. Ajusta a mistura, escreve um nome e escolhe **Exportar .cube**. O ficheiro guarda o tratamento de cor. A fotografia, o recorte e os títulos ficam de fora.
+<p align="center"><a href="https://github.com/Inspiders/videomaker-skill/archive/refs/heads/main.zip"><strong>Descarregar o kit completo</strong></a>　 /　 <a href="Guias/Guia-iPhone-16.pdf">Guia ilustrado · 20 páginas</a>　 /　 <a href="#estúdio">Estúdio de cor</a></p>
 
 ## Cinco apostas de cor para 2027
 
-Começaria pelo **azul luminoso** num plano noturno e pelo **laranja energia** numa cena em movimento. Estas paletas são experiências para testar com o teu público. Nenhuma combinação garante viralidade.
+Que imagem escolherias para o primeiro segundo de um Short? E qual aguentaria cinco minutos de conversa?
 
-| Cor de apoio | Shorts | Vídeos longos |
-| --- | --- | --- |
-| Azul luminoso `#3655FF` | Letreiros e luzes de rua | Planos noturnos com sombras frias |
-| Laranja energia `#FF632A` | Movimento, treino e contraluz | Sequências de viagem ao pôr do sol |
-| Rosa pop `#FA4E9D` | Produtos, beleza e moda | Acentos de cor num cenário de estúdio |
-| Verde prado `#84B84B` | Detalhes de plantas em movimento | Paisagens com variações de luz |
-| Argila `#BC704F` | Texturas de madeira e cerâmica | Entrevistas em interiores quentes |
+Em cada par, apliquei dois LUTs à mesma fotografia. **À esquerda**, a versão mais suave para vídeos longos em 16:9. **À direita**, a versão mais intensa para Shorts em 9:16. Podes usar qualquer um dos LUTs nos dois formatos.
 
-Os HEX são sugestões para luzes, roupa, grafismos e cenário. As versões [Shorts](LUTs/2027/Shorts) têm um efeito mais intenso. As versões [Longos](LUTs/2027/Longos) são mais suaves. Ambas funcionam em qualquer proporção.
+![Tóquio · Azul luminoso em 16:9 e 9:16](Imagens/Azul_luminoso.jpg)
 
-## Cria um LUT teu
+**Azul luminoso**　O amarelo das letras recorta a rua azul. No plano aberto, a lanterna vermelha faz contrapeso ao título. No vertical, os letreiros conduzem o olhar para o centro.
 
-- **Mistura** combina dois perfis. O equilíbrio define a proporção de A e B. A intensidade regula a mistura em relação ao original.
-- **Cor** permite alterar exposição, contraste, saturação, temperatura, sombras, altas luzes, pretos, brancos e tonalidade.
-- **Aleatório** cria uma variação. **Auto** apresenta outra a cada quatro segundos. Escolhe uma das seis miniaturas recentes para recuperar os ajustes.
-- **Guardar mistura** conserva a receita no navegador. Exporta o ficheiro para levares a cor para outro dispositivo.
-- **Títulos** exporta um PNG transparente em 4K. Coloca-o numa faixa acima do vídeo no teu editor.
+[↓ LUT Longos](https://github.com/Inspiders/videomaker-skill/raw/refs/heads/main/LUTs/2027/Longos/Azul_luminoso_Longos_2027.cube)　·　[↓ LUT Shorts](https://github.com/Inspiders/videomaker-skill/raw/refs/heads/main/LUTs/2027/Shorts/Azul_luminoso_Shorts_2027.cube)　·　[Título PNG 16:9](Titulos/2027/Azul_luminoso_16x9.png)　·　[Título PNG 9:16](Titulos/2027/Azul_luminoso_9x16.png)
 
-O Estúdio trabalha com imagens fixas. Para aplicar o tratamento a um vídeo, importa o LUT na aplicação de câmara ou edição.
+![Sol a pino · Laranja energia em 16:9 e 9:16](Imagens/Laranja_energia.jpg)
 
-## Blackmagic Camera e edição
+**Laranja energia**　O título em duas linhas ocupa o espaço livre entre as rochas. Se fores filmar uma viagem, deixa céu suficiente para as letras antes de começares a gravar.
 
-Os 26 LUTs são tabelas 3D de 33 pontos por eixo para **Rec.709 SDR**. Incluem [oito versões Full](LUTs/Full), [oito Soft a 55%](LUTs/Soft) e as dez variações de 2027.
+[↓ LUT Longos](https://github.com/Inspiders/videomaker-skill/raw/refs/heads/main/LUTs/2027/Longos/Laranja_energia_Longos_2027.cube)　·　[↓ LUT Shorts](https://github.com/Inspiders/videomaker-skill/raw/refs/heads/main/LUTs/2027/Shorts/Laranja_energia_Shorts_2027.cube)　·　[Título PNG 16:9](Titulos/2027/Laranja_energia_16x9.png)　·　[Título PNG 9:16](Titulos/2027/Laranja_energia_9x16.png)
 
-No iPhone 16 normal, grava em Rec.709 SDR. Copia o .cube para Ficheiros, procura **LUTs → Import LUT** nas definições do Blackmagic Camera e ativa a visualização. Deixa **Record LUT to Clip** desligado para poderes mudar de ideia na edição. Se a cor já estiver gravada no vídeo, evita aplicá-la duas vezes.
+![Sem filtro · Rosa pop em 16:9 e 9:16](Imagens/Rosa_pop.jpg)
 
-Se o material de origem estiver em HDR ou Log, converte-o corretamente para Rec.709 SDR antes do LUT criativo. Testa sempre um plano curto.
+**Rosa pop**　A flor e os óculos contam a história do retrato. Ao baixar o título até à camisola, o rosa fica perto do vermelho e deixa o rosto livre.
 
-## Exercício de estudo
+[↓ LUT Longos](https://github.com/Inspiders/videomaker-skill/raw/refs/heads/main/LUTs/2027/Longos/Rosa_pop_Longos_2027.cube)　·　[↓ LUT Shorts](https://github.com/Inspiders/videomaker-skill/raw/refs/heads/main/LUTs/2027/Shorts/Rosa_pop_Shorts_2027.cube)　·　[Título PNG 16:9](Titulos/2027/Rosa_pop_16x9.png)　·　[Título PNG 9:16](Titulos/2027/Rosa_pop_9x16.png)
 
-Grava dez segundos com um rosto, uma superfície branca e uma sombra. Mantém a luz e o balanço de brancos fixos. Faz três versões do mesmo plano com o original, uma paleta Shorts e a correspondente Longos.
+![Verde · Verde prado em 16:9 e 9:16](Imagens/Verde_prado.jpg)
 
-Compara a pele e os detalhes da sombra. Depois vê os três planos em sequência. Qual chama mais a atenção no primeiro segundo? Qual manterias durante uma conversa de cinco minutos? Anota a escolha e repete a experiência com outra luz.
+**Verde prado**　O verde claro lê-se melhor sobre a parte escura dos pinheiros. Experimenta deslocar o título até ao céu e repara na diferença de contraste.
 
-O guia é uma ferramenta de apoio. Aprofunda cada técnica com prática, comparação e estudo.
+[↓ LUT Longos](https://github.com/Inspiders/videomaker-skill/raw/refs/heads/main/LUTs/2027/Longos/Verde_prado_Longos_2027.cube)　·　[↓ LUT Shorts](https://github.com/Inspiders/videomaker-skill/raw/refs/heads/main/LUTs/2027/Shorts/Verde_prado_Shorts_2027.cube)　·　[Título PNG 16:9](Titulos/2027/Verde_prado_16x9.png)　·　[Título PNG 9:16](Titulos/2027/Verde_prado_9x16.png)
 
-## Materiais
+![Argila · Argila em 16:9 e 9:16](Imagens/Argila.jpg)
 
-[Guia em PDF](Guias/Guia-iPhone-16.pdf) · [Estúdio offline](Estudio.html) · [Fontes](Fontes) · [Títulos transparentes](Titulos) · [Licenças de terceiros](LICENCAS.txt)
+**Argila**　A parede, o cabelo e a pele partilham tons quentes. No corte vertical, o título desce para o ombro e deixa espaço para o olhar.
 
+[↓ LUT Longos](https://github.com/Inspiders/videomaker-skill/raw/refs/heads/main/LUTs/2027/Longos/Argila_Longos_2027.cube)　·　[↓ LUT Shorts](https://github.com/Inspiders/videomaker-skill/raw/refs/heads/main/LUTs/2027/Shorts/Argila_Shorts_2027.cube)　·　[Título PNG 16:9](Titulos/2027/Argila_16x9.png)　·　[Título PNG 9:16](Titulos/2027/Argila_9x16.png)
+
+## Estúdio
+
+![Pré-visualização do Estúdio com biblioteca, comparação e ajustes de cor](Imagens/Estudio.jpg)
+
+**Experimenta com uma imagem tua.** Extrai o [kit completo](https://github.com/Inspiders/videomaker-skill/archive/refs/heads/main.zip) e abre **Estudio.html** no Chrome ou Edge. Funciona offline com imagens fixas.
+
+1. Abre uma captura do teu vídeo em JPG, PNG ou WebP. Usa **Ajustar** para ver a imagem inteira ou **Preencher** para recortar. Arrasta para reenquadrar.
+2. Em **Paletas 2027**, escolhe uma das versões da galeria. Usa **Comparar** para ver o que mudou na pele, nas sombras e nas zonas mais claras.
+3. Em **Mistura**, combina dois perfis. Em **Cor**, ajusta a exposição e o contraste. Experimenta **Aleatório** ou usa **Auto** para ver uma nova variação a cada quatro segundos.
+4. Usa **Guardar mistura** para voltar à receita no navegador. Escolhe **Exportar .cube** para levar a cor para a câmara ou para o editor de vídeo.
+
+**Para montar a cena**, coloca o PNG transparente numa faixa acima do vídeo. O ficheiro de cor guarda apenas o tratamento da imagem. Podes criar o teu próprio texto em **Títulos** ou usar os [dez títulos em 4K](Titulos/2027).
+
+<details>
+<summary><strong>Como usar os 26 LUTs no Blackmagic Camera</strong></summary>
+
+Os LUTs 3D de 33 pontos por eixo foram preparados para **Rec.709 SDR**. Tens [oito Full](LUTs/Full), [oito Soft a 55%](LUTs/Soft) e [dez versões de 2027](LUTs/2027).
+
+No iPhone 16 normal, grava em Rec.709 SDR. Copia o .cube para Ficheiros, abre **LUTs → Import LUT** nas definições do Blackmagic Camera e ativa a pré-visualização. Mantém **Record LUT to Clip** desligado para poderes mudar de cor na edição.
+
+Se a tua câmara permitir gravar em Log, podes fazê-lo para teres mais margem na edição. Para material Log ou HDR, converte primeiro para Rec.709 SDR com a transformação adequada à origem. Aplica o LUT criativo uma só vez.
+
+</details>
+
+## Um exercício para o próximo plano
+
+Grava dez segundos com um rosto, uma superfície branca e uma sombra. Fixa a luz e o balanço de brancos. Compara o original com as duas versões de **Argila**. Em qual delas a pele continua natural? Ainda consegues distinguir a textura na sombra?
+
+> Criei este guia com o meu iPhone 16. É o meu primeiro projeto de 2027 e uma ferramenta de estudo para quem está a começar e para quem já vive da criação de conteúdo. Estas cinco cores são as minhas apostas para o ano. Experimenta-as com a tua luz e o teu público.
+>
+> **Adelino Manuel**
+
+[Guia ilustrado](Guias/Guia-iPhone-16.pdf)　 /　 [Fontes](Fontes)　 /　 [Títulos](Titulos)　 /　 [Fotografias de demonstração e licenças](LICENCAS.txt)
